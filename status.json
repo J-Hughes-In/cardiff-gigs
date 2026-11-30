@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T15:59:03.051Z",
+  "generatedAt": "2026-11-30T20:51:56.236Z",
   "run": {
     "mode": "full",
-    "durationMs": 2768754,
+    "durationMs": 2623447,
     "scrapersAttempted": 17,
     "scrapersTotal": 17
   },
   "totals": {
-    "previousEvents": 696,
-    "currentEvents": 695,
-    "change": -1,
-    "newEvents": 10
+    "previousEvents": 695,
+    "currentEvents": 696,
+    "change": 1,
+    "newEvents": 1
   },
   "summary": {
     "ok": 14,
@@ -36,9 +36,9 @@
       "currentCount": 2,
       "change": 0,
       "lastSuccess": "2026-11-29T16:55:08.223Z",
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "attempts": 1,
-      "durationMs": 45690,
+      "durationMs": 45760,
       "error": null
     },
     {
@@ -51,9 +51,9 @@
       "currentCount": 19,
       "change": 0,
       "lastSuccess": null,
-      "consecutiveFailures": 86,
+      "consecutiveFailures": 87,
       "attempts": 1,
-      "durationMs": 5229,
+      "durationMs": 5343,
       "error": null
     },
     {
@@ -66,9 +66,9 @@
       "currentCount": 93,
       "change": 0,
       "lastSuccess": "2026-11-19T01:47:55.233Z",
-      "consecutiveFailures": 56,
+      "consecutiveFailures": 57,
       "attempts": 1,
-      "durationMs": 237499,
+      "durationMs": 236740,
       "error": null
     },
     {
@@ -80,10 +80,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2811,
+      "durationMs": 4030,
       "error": null
     },
     {
@@ -95,10 +95,10 @@
       "previousCount": 19,
       "currentCount": 19,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2348,
+      "durationMs": 2295,
       "error": null
     },
     {
@@ -107,13 +107,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 86,
-      "previousCount": 91,
+      "previousCount": 85,
       "currentCount": 85,
-      "change": -6,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "change": 0,
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1154,
+      "durationMs": 954,
       "error": null
     },
     {
@@ -121,14 +121,14 @@
       "venue": "Depot Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 65,
-      "previousCount": 62,
-      "currentCount": 63,
+      "eventsReturned": 66,
+      "previousCount": 63,
+      "currentCount": 64,
       "change": 1,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 13250,
+      "durationMs": 13408,
       "error": null
     },
     {
@@ -140,10 +140,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 6360,
+      "durationMs": 6106,
       "error": null
     },
     {
@@ -155,10 +155,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 21944,
+      "durationMs": 21833,
       "error": null
     },
     {
@@ -167,13 +167,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 119,
-      "previousCount": 118,
+      "previousCount": 119,
       "currentCount": 119,
-      "change": 1,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "change": 0,
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 662380,
+      "durationMs": 670339,
       "error": null
     },
     {
@@ -185,10 +185,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4209,
+      "durationMs": 3822,
       "error": null
     },
     {
@@ -196,14 +196,14 @@
       "venue": "Sherman Theatre",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 27,
+      "eventsReturned": 18,
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 540978,
+      "durationMs": 373260,
       "error": null
     },
     {
@@ -215,10 +215,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3371,
+      "durationMs": 3352,
       "error": null
     },
     {
@@ -230,10 +230,10 @@
       "previousCount": 21,
       "currentCount": 21,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 635,
+      "durationMs": 882,
       "error": null
     },
     {
@@ -242,13 +242,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 164,
-      "previousCount": 78,
+      "previousCount": 79,
       "currentCount": 79,
-      "change": 1,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "change": 0,
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 14136,
+      "durationMs": 9521,
       "error": null
     },
     {
@@ -257,13 +257,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 55,
-      "previousCount": 47,
+      "previousCount": 49,
       "currentCount": 49,
-      "change": 2,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "change": 0,
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 14829,
+      "durationMs": 3293,
       "error": null
     },
     {
@@ -275,10 +275,10 @@
       "previousCount": 74,
       "currentCount": 74,
       "change": 0,
-      "lastSuccess": "2026-11-30T15:59:03.051Z",
+      "lastSuccess": "2026-11-30T20:51:56.236Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5952,
+      "durationMs": 7434,
       "error": null
     }
   ]
