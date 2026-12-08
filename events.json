@@ -331,22 +331,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 23,
-    "ticketPriceTo": 40,
+    "ticketPriceTo": 23,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£23–£40"
+    "ticketPriceLabel": "£23"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -4019,7 +4019,7 @@
         "availabilityEstimate": 76
       }
     ],
-    "popularityScore": 35,
+    "popularityScore": 34,
     "popularityLabel": "Moderate demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1786541163262/Disney-PrincessConcert-Cardiff-1200x960.jpg",
@@ -7799,8 +7799,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 77,
-      "totalAvailable": 1016,
-      "totalOccupied": 5638,
+      "totalAvailable": 1014,
+      "totalOccupied": 5640,
       "performancesWithData": 6
     },
     "popularityScore": 71,
@@ -8068,8 +8068,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 77,
-      "totalAvailable": 1093,
-      "totalOccupied": 4317,
+      "totalAvailable": 1092,
+      "totalOccupied": 4318,
       "performancesWithData": 5
     },
     "popularityScore": 70,
@@ -8460,8 +8460,8 @@
       "avgOccupancyPct": 100,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 100,
-      "totalAvailable": 2,
-      "totalOccupied": 1032,
+      "totalAvailable": 3,
+      "totalOccupied": 1031,
       "performancesWithData": 1
     },
     "popularityScore": 80,
@@ -9694,8 +9694,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 68,
       "minOccupancyPct": 53,
-      "totalAvailable": 1241,
-      "totalOccupied": 1865,
+      "totalAvailable": 1239,
+      "totalOccupied": 1867,
       "performancesWithData": 3
     },
     "popularityScore": 43,
@@ -10616,8 +10616,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 62,
-      "totalAvailable": 1794,
-      "totalOccupied": 4698,
+      "totalAvailable": 1793,
+      "totalOccupied": 4699,
       "performancesWithData": 6
     },
     "popularityScore": 77,
@@ -11585,8 +11585,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 229,
-      "totalOccupied": 805,
+      "totalAvailable": 226,
+      "totalOccupied": 808,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -17744,26 +17744,6 @@
     "genre": "Christmas"
   },
   {
-    "title": "Andy Zaltzman: 2026 – The Certifiable History",
-    "date": "Friday, 29 January 2027",
-    "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
-    "category": "Comedy",
-    "url": "https://www.shermantheatre.co.uk/event/andy-zaltzman-2026-the-certifiable-history/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-10-24T14:44:01.175Z",
-    "details": "29 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg"
-    ],
-    "subcategory": "Andy Zaltzman: 2026 &#8211; The Certifiable History",
-    "ticketPriceFrom": 25,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£25",
-    "primaryCategory": "Comedy",
-    "genre": "Comedy"
-  },
-  {
     "title": "Monument",
     "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
     "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
@@ -17782,6 +17762,26 @@
     "ticketPriceLabel": "£20",
     "primaryCategory": "Other",
     "genre": "Made at Sherman"
+  },
+  {
+    "title": "Andy Zaltzman: 2026 – The Certifiable History",
+    "date": "Friday, 29 January 2027",
+    "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
+    "category": "Comedy",
+    "url": "https://www.shermantheatre.co.uk/event/andy-zaltzman-2026-the-certifiable-history/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-10-24T14:44:01.175Z",
+    "details": "29 Jan 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg"
+    ],
+    "subcategory": "Andy Zaltzman: 2026 &#8211; The Certifiable History",
+    "ticketPriceFrom": 25,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£25",
+    "primaryCategory": "Comedy",
+    "genre": "Comedy"
   },
   {
     "title": "Jack Skipper: Nothing Heavy",
@@ -18054,6 +18054,27 @@
     "ticketPriceLabel": "£25",
     "primaryCategory": "Theatre",
     "genre": "Theatre"
+  },
+  {
+    "title": "Gwenllïan",
+    "date": "Monday, 20 September 2027 – Friday, 24 September 2027",
+    "description": "Gwenllïan lives a quiet life as a nun, knowing nothing of the world beyond the priory walls or of her true identity as the heir to the Welsh crown. But every night, she is plagued by hellish nightmares and haunted by voices speaking a strange and unfamiliar tongue – voices she believes belong to the devil himself…",
+    "category": "Drama",
+    "url": "https://www.shermantheatre.co.uk/event/gwenllian/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-08T07:10:45.288Z",
+    "details": "20-24 Sept 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg"
+    ],
+    "subcategory": "Gwenllïan",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 30,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£30",
+    "primaryCategory": "Theatre",
+    "genre": "Drama"
   },
   {
     "title": "LIAM C",
