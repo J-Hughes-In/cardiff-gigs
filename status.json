@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T22:36:01.077Z",
+  "generatedAt": "2026-12-09T01:15:20.641Z",
   "run": {
     "mode": "full",
-    "durationMs": 2551951,
+    "durationMs": 2507898,
     "scrapersAttempted": 19,
     "scrapersTotal": 19
   },
   "totals": {
-    "previousEvents": 738,
-    "currentEvents": 735,
-    "change": -3,
-    "newEvents": 0
+    "previousEvents": 735,
+    "currentEvents": 730,
+    "change": -5,
+    "newEvents": 4
   },
   "summary": {
     "ok": 17,
@@ -35,9 +35,9 @@
       "currentCount": 2,
       "change": 0,
       "lastSuccess": "2026-12-07T01:40:36.054Z",
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "attempts": 1,
-      "durationMs": 45558,
+      "durationMs": 45657,
       "error": null
     },
     {
@@ -50,9 +50,9 @@
       "currentCount": 6,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 35,
+      "consecutiveFailures": 36,
       "attempts": 1,
-      "durationMs": 573,
+      "durationMs": 780,
       "error": null
     },
     {
@@ -60,14 +60,14 @@
       "venue": "Canopi Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 5,
+      "eventsReturned": 4,
       "previousCount": 5,
-      "currentCount": 5,
-      "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "currentCount": 4,
+      "change": -1,
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3308,
+      "durationMs": 2707,
       "error": null
     },
     {
@@ -79,10 +79,10 @@
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2166,
+      "durationMs": 2437,
       "error": null
     },
     {
@@ -94,10 +94,10 @@
       "previousCount": 80,
       "currentCount": 80,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 994,
+      "durationMs": 3021,
       "error": null
     },
     {
@@ -105,14 +105,14 @@
       "venue": "Depot Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 81,
+      "eventsReturned": 80,
       "previousCount": 79,
-      "currentCount": 79,
-      "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "currentCount": 78,
+      "change": -1,
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 15193,
+      "durationMs": 14698,
       "error": null
     },
     {
@@ -124,10 +124,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4859,
+      "durationMs": 6096,
       "error": null
     },
     {
@@ -139,10 +139,10 @@
       "previousCount": 1,
       "currentCount": 1,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 12789,
+      "durationMs": 13419,
       "error": null
     },
     {
@@ -154,10 +154,10 @@
       "previousCount": 15,
       "currentCount": 15,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 32644,
+      "durationMs": 29516,
       "error": null
     },
     {
@@ -169,10 +169,10 @@
       "previousCount": 129,
       "currentCount": 129,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 733421,
+      "durationMs": 727048,
       "error": null
     },
     {
@@ -180,14 +180,14 @@
       "venue": "Porters Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 29,
+      "eventsReturned": 27,
       "previousCount": 28,
-      "currentCount": 28,
-      "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "currentCount": 26,
+      "change": -2,
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2045,
+      "durationMs": 1927,
       "error": null
     },
     {
@@ -199,10 +199,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4168,
+      "durationMs": 4331,
       "error": null
     },
     {
@@ -211,13 +211,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 18,
-      "previousCount": 21,
+      "previousCount": 18,
       "currentCount": 18,
-      "change": -3,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "change": 0,
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 362834,
+      "durationMs": 368798,
       "error": null
     },
     {
@@ -229,10 +229,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3278,
+      "durationMs": 3702,
       "error": null
     },
     {
@@ -244,10 +244,10 @@
       "previousCount": 19,
       "currentCount": 19,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2009,
+      "durationMs": 833,
       "error": null
     },
     {
@@ -259,10 +259,10 @@
       "previousCount": 78,
       "currentCount": 78,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5536,
+      "durationMs": 4629,
       "error": null
     },
     {
@@ -274,10 +274,10 @@
       "previousCount": 52,
       "currentCount": 52,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7859,
+      "durationMs": 5644,
       "error": null
     },
     {
@@ -285,14 +285,14 @@
       "venue": "Utilita Arena Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 71,
+      "eventsReturned": 70,
       "previousCount": 71,
-      "currentCount": 71,
-      "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "currentCount": 70,
+      "change": -1,
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7362,
+      "durationMs": 6862,
       "error": null
     },
     {
@@ -304,10 +304,10 @@
       "previousCount": 102,
       "currentCount": 102,
       "change": 0,
-      "lastSuccess": "2026-12-08T22:36:01.077Z",
+      "lastSuccess": "2026-12-09T01:15:20.641Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4973,
+      "durationMs": 6556,
       "error": null
     }
   ]
