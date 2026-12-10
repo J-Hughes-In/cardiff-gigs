@@ -331,22 +331,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 23,
-    "ticketPriceTo": 23,
+    "ticketPriceTo": 40,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£23"
+    "ticketPriceLabel": "£23–£40"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -5686,7 +5686,7 @@
         "availabilityEstimate": 15
       }
     ],
-    "popularityScore": 14,
+    "popularityScore": 13,
     "popularityLabel": "Very low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1793715359473/BE%20Cardiff%20web%201280x960%20WHITE.jpg",
@@ -6692,8 +6692,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 89,
-      "totalAvailable": 114,
-      "totalOccupied": 920,
+      "totalAvailable": 112,
+      "totalOccupied": 922,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -7807,8 +7807,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 93,
       "minOccupancyPct": 78,
-      "totalAvailable": 974,
-      "totalOccupied": 5680,
+      "totalAvailable": 972,
+      "totalOccupied": 5682,
       "performancesWithData": 6
     },
     "popularityScore": 72,
@@ -8349,7 +8349,7 @@
       "totalOccupied": 964,
       "performancesWithData": 1
     },
-    "popularityScore": 53,
+    "popularityScore": 52,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Dianne And Vito Back In Business  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "After whirlwind seasons on and off the dance floor, Dianne and Vito are heading back on tour with a spectacular new show - bigger, bolder and more exhilarating than ever.  Back in Business explodes with the passion, personality and electric chemistry that have made this dynamic duo audience favourites. A dazzling celebration of dance, music and laughter, the show reunites two of the UK’s most magnetic performers for a night packed with breathtaking choreography, playful comedy and irresistible charm, not to mention the genuine chemistry you only get when best friends share the stage.  From fiery Latin to timeless ballroom - and everything in between - every routine bursts with style, storytelling and emotion. Created by Dianne and Vito alongside world-class choreographers and a visionary artistic team, this spectacular production delivers show-stopping moments, sensational creativity and stories that linger long after the final curtain.  Heading to Cardiff in spring, Back in Business promises glamour, rhythm and pure joy in one unforgettable evening.  Book your tickets now and experience Dianne and Vito back where they belong - centre stage!",
@@ -8627,8 +8627,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 435,
-      "totalOccupied": 599,
+      "totalAvailable": 437,
+      "totalOccupied": 597,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -9710,8 +9710,8 @@
       "avgOccupancyPct": 62,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 54,
-      "totalAvailable": 1190,
-      "totalOccupied": 1916,
+      "totalAvailable": 1191,
+      "totalOccupied": 1915,
       "performancesWithData": 3
     },
     "popularityScore": 45,
@@ -10138,8 +10138,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 465,
-      "totalOccupied": 569,
+      "totalAvailable": 463,
+      "totalOccupied": 571,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -10636,7 +10636,7 @@
       "totalOccupied": 4716,
       "performancesWithData": 6
     },
-    "popularityScore": 78,
+    "popularityScore": 77,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Singin' In The Rain at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Jonathan Church Theatre Productions presents The Chichester Festival Theatre, Stage Entertainment and Sheffield Theatres production of Singin’ in the Rain, based on the classic Metro-Goldwyn-Mayer film. Screenplay by Betty Comden and Adolph Green. Songs by Nacio Herb Brown and Arthur Freed. Performed by arrangement with Music Theatre International.  A smash-hit in the West End and across the world, this irresistibly charming show comes to New Theatre Cardiff to make a splash in August 2027!  Starring Natalie Anderson (Emmerdale, The Royal) as Lina Lamont, Grant Almirall as Don Lockwood, Nicole-Lily Baisden as Kathy Selden and Matthew Maddison as Cosmo Brown, journey back to the glamour and romance of Hollywood in the roaring 20’s with high-energy choreography and sumptuous set designs (including over 14,000 litres of water on stage).  Beautiful, charismatic, and very much in love (if you believe what you read in the press), Hollywood’s golden couple, Don Lockwood and Lina Lamont have the world at their feet. But when “talkies” start to replace silent movies, and an aspiring actress is drafted in to save the day, life as they know it is turned upside down.  Combining all the romance and wit of one of the world’s best- loved films, Singin’ in the Rain features the glorious MGM score including Good Morning, Make ‘em Laugh and the legendary Singin’ in the Rain.  Don’t save it for a rainy day, book your tickets now!",
@@ -11280,8 +11280,8 @@
       "avgOccupancyPct": 44,
       "maxOccupancyPct": 44,
       "minOccupancyPct": 44,
-      "totalAvailable": 578,
-      "totalOccupied": 456,
+      "totalAvailable": 577,
+      "totalOccupied": 457,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -11438,8 +11438,8 @@
     "availability": "GOOD",
     "availabilityRange": "20-50%",
     "availabilityEstimate": 40,
-    "popularityScore": 30,
-    "popularityLabel": "Moderate demand",
+    "popularityScore": 29,
+    "popularityLabel": "Low demand",
     "description": "Book your tickets to Hand Made Man With Patrick Grant  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Join host of the Great British Sewing Bee Patrick Grant as he takes you behind the scenes of the Sewing Bee workroom, through Savile Row and on a journey to understanding what it means to craft and be creative in today’s world. \n\nWith no shortage of stories from his time on telly, Patrick shares some of the greatest triumphs as well as the last-minute disasters that are all part and parcel of making things that last.\n\nPatrick will explore how our relationship with clothing has gone wrong in ways we barely notice: 100 billion garments produced every year, a third of them never worn, and the equivalent of a bin lorry full of clothes burned or buried every single second. But his argument is not nostalgic. It’s personal, economic, and quietly radical—about what gets lost when price becomes the only measure of value, and what might be recovered when it isn't.\n\nWith the chance to ask Patrick your own questions, expect an evening about craftmanship, creativity, and the joy of art in a world increasingly held together by Polyester and wishful thinking.",
     "ticketPriceTo": 35.5,
@@ -17781,6 +17781,11 @@
     "venue": "Sherman Theatre",
     "scrapedAt": "2026-10-24T14:44:01.175Z",
     "details": "29 Jan 2027",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "popularityScore": 80,
+    "popularityLabel": "Very high demand",
     "imageUrls": [
       "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg"
     ],
@@ -17870,6 +17875,24 @@
     "ticketPriceLabel": "£19.50",
     "primaryCategory": "Theatre",
     "genre": "Drama"
+  },
+  {
+    "title": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "date": "Wednesday, 10 March 2027",
+    "description": "A funny, heart-warming, brand new show from Shôn Dale-Jones about the pursuit of optimism that will leave you a little more determined to feel hopeful - a joyous mix of theatre, storytelling, and stand-up comedy from this BBC award-winning writer.",
+    "category": "Theatre",
+    "url": "https://www.shermantheatre.co.uk/event/shon-dale-jones-the-office-of-eternal-optimism/",
+    "imageUrl": "",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-10T05:36:43.195Z",
+    "details": "9 & 10 Mar 2027",
+    "subcategory": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£20",
+    "primaryCategory": "Theatre",
+    "genre": "Theatre"
   },
   {
     "title": "Macbeth",
@@ -18044,26 +18067,6 @@
     "ticketPriceLabel": "£22.50",
     "primaryCategory": "Comedy",
     "genre": "Comedy"
-  },
-  {
-    "title": "Alistair McGowan: Like Never Before",
-    "date": "Friday, 21 May 2027",
-    "description": "In two charming hours, Alistair gives us a host of (non-political) impersonations, delivers his own affecting and deceptively simple poems and plays a dozen short and beautiful piano pieces (by Satie, Debussy, Tiersen, Piazzolla and others) - all seamlessly interwoven to reveal the heart and mind of the man behind the voices Like Never Before.",
-    "category": "Theatre",
-    "url": "https://www.shermantheatre.co.uk/event/alistair-mcgowan-like-never-before/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/AM-HERO-V04-landscape-crop.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-03T13:00:37.703Z",
-    "details": "21 May 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/AM-HERO-V04-landscape-crop.jpg"
-    ],
-    "subcategory": "Alistair McGowan: Like Never Before",
-    "ticketPriceFrom": 25,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£25",
-    "primaryCategory": "Theatre",
-    "genre": "Theatre"
   },
   {
     "title": "LIAM C",
