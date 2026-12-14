@@ -270,22 +270,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 23,
-    "ticketPriceTo": 40,
+    "ticketPriceTo": 23,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£23–£40"
+    "ticketPriceLabel": "£23"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -6354,8 +6354,8 @@
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 75,
-      "totalAvailable": 663,
-      "totalOccupied": 4748,
+      "totalAvailable": 659,
+      "totalOccupied": 4752,
       "performancesWithData": 5
     },
     "popularityScore": 80,
@@ -6527,8 +6527,8 @@
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 91,
       "minOccupancyPct": 91,
-      "totalAvailable": 90,
-      "totalOccupied": 944,
+      "totalAvailable": 89,
+      "totalOccupied": 945,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -6865,8 +6865,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 86,
       "minOccupancyPct": 86,
-      "totalAvailable": 144,
-      "totalOccupied": 890,
+      "totalAvailable": 143,
+      "totalOccupied": 891,
       "performancesWithData": 1
     },
     "popularityScore": 63,
@@ -6981,13 +6981,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 68,
+    "availabilityEstimate": 67,
     "seatingAggregate": {
-      "avgOccupancyPct": 68,
-      "maxOccupancyPct": 68,
-      "minOccupancyPct": 68,
-      "totalAvailable": 334,
-      "totalOccupied": 706,
+      "avgOccupancyPct": 67,
+      "maxOccupancyPct": 67,
+      "minOccupancyPct": 67,
+      "totalAvailable": 339,
+      "totalOccupied": 701,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -7180,13 +7180,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 85,
+    "availabilityEstimate": 84,
     "seatingAggregate": {
-      "avgOccupancyPct": 85,
-      "maxOccupancyPct": 90,
+      "avgOccupancyPct": 84,
+      "maxOccupancyPct": 89,
       "minOccupancyPct": 77,
-      "totalAvailable": 667,
-      "totalOccupied": 3646,
+      "totalAvailable": 669,
+      "totalOccupied": 3644,
       "performancesWithData": 4
     },
     "popularityScore": 67,
@@ -7226,8 +7226,8 @@
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 91,
       "minOccupancyPct": 91,
-      "totalAvailable": 91,
-      "totalOccupied": 943,
+      "totalAvailable": 89,
+      "totalOccupied": 945,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7338,16 +7338,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 67,
+    "availabilityEstimate": 68,
     "seatingAggregate": {
-      "avgOccupancyPct": 67,
-      "maxOccupancyPct": 67,
-      "minOccupancyPct": 67,
-      "totalAvailable": 337,
-      "totalOccupied": 697,
+      "avgOccupancyPct": 68,
+      "maxOccupancyPct": 68,
+      "minOccupancyPct": 68,
+      "totalAvailable": 335,
+      "totalOccupied": 699,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 49,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Classic Rock Show 2027  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Featuring The Beatles, Pink Floyd, Led Zeppelin, Queen, The Rolling Stones, AC/DC, The Eagles, Dire Straits, Meat Loaf, Van Halen, The Who, Lynyrd Skynyrd, ZZ Top, Fleetwood Mac and more An amazing opportunity for rock fans, young and old, to celebrate three decades of the world’s greatest classic rock music with a stunning multi-million dollar sound and light show to match. Note-for-note, anthem after anthem and riff after riff - culminating in a show-stopping guitar duel, that is definitely not to be missed. 'Utterly Brilliant In Every Way’ Chicago Tribune 'A Gem Of A Rock Show’ YouTube",
@@ -7423,8 +7423,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 164,
-      "totalOccupied": 870,
+      "totalAvailable": 163,
+      "totalOccupied": 871,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7464,8 +7464,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 170,
-      "totalOccupied": 870,
+      "totalAvailable": 168,
+      "totalOccupied": 872,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -7964,16 +7964,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 55,
+    "availabilityEstimate": 54,
     "seatingAggregate": {
-      "avgOccupancyPct": 55,
-      "maxOccupancyPct": 55,
-      "minOccupancyPct": 55,
-      "totalAvailable": 467,
-      "totalOccupied": 567,
+      "avgOccupancyPct": 54,
+      "maxOccupancyPct": 54,
+      "minOccupancyPct": 54,
+      "totalAvailable": 473,
+      "totalOccupied": 561,
       "performancesWithData": 1
     },
-    "popularityScore": 44,
+    "popularityScore": 43,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Lulu - Let The Girl Sing Out - All The Hits Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The UK’s greatest female rock ’n’ roll legend, Lulu, returns to the stage with Let The Girl Sing Out – All The Hits, a spectacular celebration of her extraordinary career.  From Eurovision winner and Bond theme singer to releasing the biggest-selling record in the US in 1967 with To Sir With Love, receiving an OBE, reaching number one with the biggest boyband since The Beatles and becoming a best-selling author, Lulu has captivated audiences for over six decades.  Now, with the release of her brand-new album, Let The Girl Sing Out, Lulu brings together her greatest hits, unforgettable stories and exciting new music for a show not to be missed.",
@@ -9326,8 +9326,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 61,
-      "totalAvailable": 1152,
-      "totalOccupied": 2094,
+      "totalAvailable": 1150,
+      "totalOccupied": 2096,
       "performancesWithData": 3
     },
     "popularityScore": 57,
@@ -9411,8 +9411,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 251,
-      "totalOccupied": 783,
+      "totalAvailable": 249,
+      "totalOccupied": 785,
       "performancesWithData": 1
     },
     "popularityScore": 64,
@@ -9537,8 +9537,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 58,
-      "totalAvailable": 1112,
-      "totalOccupied": 1994,
+      "totalAvailable": 1110,
+      "totalOccupied": 1996,
       "performancesWithData": 3
     },
     "popularityScore": 46,
@@ -10344,8 +10344,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 437,
-      "totalOccupied": 597,
+      "totalAvailable": 435,
+      "totalOccupied": 599,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -10629,8 +10629,8 @@
       "avgOccupancyPct": 43,
       "maxOccupancyPct": 46,
       "minOccupancyPct": 37,
-      "totalAvailable": 2488,
-      "totalOccupied": 1840,
+      "totalAvailable": 2491,
+      "totalOccupied": 1837,
       "performancesWithData": 4
     },
     "popularityScore": 43,
@@ -11326,8 +11326,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 53,
-      "totalAvailable": 1871,
-      "totalOccupied": 4621,
+      "totalAvailable": 1870,
+      "totalOccupied": 4622,
       "performancesWithData": 6
     },
     "popularityScore": 57,
@@ -11608,8 +11608,8 @@
       "avgOccupancyPct": 34,
       "maxOccupancyPct": 34,
       "minOccupancyPct": 34,
-      "totalAvailable": 684,
-      "totalOccupied": 350,
+      "totalAvailable": 682,
+      "totalOccupied": 352,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -12346,23 +12346,6 @@
     "primaryCategory": "Music",
     "description": "FRIDAY 26TH NOVEMBER 2027\n19:00 | 14+ (UNDER 16S TO BE ACCOMPANIED BY AN ADULT)",
     "date": "Friday, 26 November 2027"
-  },
-  {
-    "title": "The Darkness",
-    "date": "Sunday, 13 December 2026",
-    "details": "Sunday Doors: 18:00",
-    "url": "https://www.livenation.co.uk/event/the-darkness-cardiff-tickets-edp1636742",
-    "venue": "Utilita Arena Cardiff",
-    "scrapedAt": "2026-05-28T11:32:08.295Z",
-    "description": "The Darkness | 2026-12-13T23:59:00Z | Utilita Arena Cardiff",
-    "shortDescription": "Buy tickets for The Darkness at Utilita Arena Cardiff on Sun, 13 Dec 2026 at www.livenation.co.uk. Search for United Kingdom and international concert tickets, tour dates and venues in your area with the world's largest concert search engine.",
-    "imageUrl": "https://dynamicmedia.livenationinternational.com/q/w/m/db0cccac-b8af-4d20-80fb-0a3092e0f755.jpg",
-    "imageUrls": [
-      "https://dynamicmedia.livenationinternational.com/q/w/m/db0cccac-b8af-4d20-80fb-0a3092e0f755.jpg"
-    ],
-    "eventStartDate": "2026-12-13T23:59:00Z",
-    "eventEndDate": "2026-12-13",
-    "primaryCategory": "Music"
   },
   {
     "title": "Kasabian: Nothing Better Than This Tour 2026",
@@ -14076,24 +14059,6 @@
     "primaryCategory": "Music"
   },
   {
-    "title": "Bingo Lingo: Good Friday Special",
-    "date": "Friday, 26 March 2027",
-    "url": "https://depotcardiff.com/event/bingo-lingo-good-friday-special/",
-    "venue": "Depot Cardiff",
-    "scrapedAt": "2026-12-04T16:23:35.948Z",
-    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2025/10/cover3.jpg",
-    "description": "Get ready for a night like no other. BINGO LINGO isn’t your nan’s bingo — it’s a full-blown party packed with huge anthems, outrageous on-stage battles, epic prizes, and hilarious hosts bringing chaos every step of the way. Whether you’re a bingo newbie or a seasoned pro, expect the unexpected: 💃 Wild rounds. 🚨 The legendary rave round. 🎤 Crowd interaction. 🎁 Prizes so good they’ll change your life… 🕺 Stage antics that’ll have you laughing all night. 🌞 Glorious sunshine every night… maybe. 🎟️ TICKETS &amp; TABLES Everyone needs an entry ticket Doors: 18:00 Last entry: 20:00 Reserved tables available (book ahead!) – Small tables hold 8, large tables hold 16. Unreserved tables are held for ticket holders on a first-come basis Birthday, Hen, and Stag packages available 🔥 WHAT IS BINGO LINGO? Imagine bingo, but completely reimagined — with huge music anthems, crazy prizes, wild games, and nonstop laughs from start to finish. This isn’t a quiet night with a dabber — it’s your new favourite party. Whether you’re coming with mates, on a big night out, or just up for something different, BINGO LINGO is packed with high-energy hosts, ridiculous on-stage antics, and unforgettable moments. You don’t need to know the rules — just bring your crew, grab a drink, and get ready to shout for bingo, sing along, and maybe even win something bizarre. 🔗 Terms &amp; FAQs: bingolingo.club",
-    "shortDescription": "Bingo, but not as you know it! Get ready for a night packed with huge anthems, outrageous on-stage battles, epic prizes, and hilarious hosts.",
-    "imageUrls": [
-      "https://depotcardiff.com/wp-content/uploads/2025/10/cover3.jpg",
-      "https://depotcardiff.com/wp-content/uploads/2025/10/cover3.jpg.webp"
-    ],
-    "eventStartDate": "2027-03-26T18:00:00+00:00",
-    "eventEndDate": "2027-03-26T23:00:00+00:00",
-    "subcategory": "Bingo Lingo: Good Friday Special",
-    "primaryCategory": "Music"
-  },
-  {
     "title": "Martin Kemp – Back To The 80s!",
     "date": "Saturday, 27 March 2027",
     "url": "https://depotcardiff.com/event/martin-kemp-back-to-the-80s/",
@@ -14954,20 +14919,6 @@
     "eventEndDate": "2027-11-06T23:00:00+00:00",
     "subcategory": "History Of Jungle",
     "primaryCategory": "Music"
-  },
-  {
-    "title": "Belle & Sebastian",
-    "date": "Sunday, 13 December 2026",
-    "location": "The Great Hall",
-    "url": "https://www.cardiffstudents.com/ents/event/43075/",
-    "venue": "Cardiff SU",
-    "scrapedAt": "2026-06-15T10:35:30.923Z",
-    "imageUrl": "https://www.cardiffstudents.com/asset/Event/6033/Belle-Sebastian-2026-Full-Tour-1920x1080.jpeg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit",
-    "imageUrls": [
-      "https://www.cardiffstudents.com/asset/Event/6033/Belle-Sebastian-2026-Full-Tour-1920x1080.jpeg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit"
-    ],
-    "primaryCategory": "Music",
-    "description": "universe: belle-sebastian-tickets-LWYJ65"
   },
   {
     "title": "Florence Black",
@@ -16908,55 +16859,6 @@
     "ticketPriceLabel": "£17.50"
   },
   {
-    "title": "Rachel Stamp (acoustic)",
-    "date": "Sunday, 13 December 2026",
-    "eventStartDate": "2026-12-13T19:30:00+00:00",
-    "url": "https://www.fuelrockclub.co.uk/rachel-stamp/",
-    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8726-web.webp",
-    "venue": "Fuel Rock Club",
-    "scrapedAt": "2026-12-07T09:51:02.526Z",
-    "ticketPriceFrom": 15,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£15.00 + booking fee",
-    "details": "Doors 19:30 · Ages: All Ages, 18+ After 10pm -18+ from 10pm",
-    "ticketUrl": "https://www.universe.com/events/rachel-stamp-acoustic-tickets-FDJQWP",
-    "description": "Rachel Stamp play an acoustic show at Fuel Rock Club, Cardiff on 13 December 2026. Discover the event and find show information and ticket details.",
-    "shortDescription": "Rachel Stamp play an acoustic show at Fuel Rock Club, Cardiff on 13 December 2026. Discover the event and find show information and ticket details.",
-    "imageUrls": [
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8726-web.webp",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/RACHEL-STAMP-FUEL-772x1024.png",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8726-web-768x1019.webp"
-    ],
-    "eventEndDate": "2026-12-13T22:30:00+00:00",
-    "subcategory": "Rachel Stamp (acoustic)",
-    "primaryCategory": "Theatre",
-    "genre": "Folk"
-  },
-  {
-    "title": "The Darkness – Unofficial Aftershow Party",
-    "date": "Sunday, 13 December 2026 – Monday, 14 December 2026",
-    "eventStartDate": "2026-12-13T23:00:00+00:00",
-    "url": "https://www.fuelrockclub.co.uk/the-darkness/",
-    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/Pixlr_20261203204259884.jpg",
-    "venue": "Fuel Rock Club",
-    "scrapedAt": "2026-12-07T09:51:02.526Z",
-    "details": "Doors 23:00 · Ages: 18+ -18+ from 10pm",
-    "ticketUrl": "https://www.universe.com/events/the-darkness-unofficial-after-party-tickets-C4H1NF",
-    "description": "Join us for drinks after The Darkness play at the Utilita on Sunday 13th December!\r\n\r\nDJ LC is going to be bringing all the energy, playing classic rock and power ballads in to the early hours.\r\n\r\nExpect to hear the likes of The Darkness, Queen, Def Leppard, Bon Jovi, Guns N’ Roses, Aerosmith, AC/DC, Whitesnake, Europe, Journey, Heart, Foreigner, Meat Loaf, Alice Cooper, KISS, Mötley Crüe, Poison, Skid Row, Cinderella, Warrant, Extreme, Mr. Big, Scorpions, Van Halen, Rainbow, Thin Lizzy, Boston, REO Speedwagon, Twisted Sister, Steel Panther and more!\r\n\r\nEntry is FREE!!!",
-    "shortDescription": "Join us for drinks after The Darkness play at the Utilita on Sunday 13th December! DJ LC is going to be bringing all the energy, playing classic rock and power ballads in to the early hours. Expect to hear the likes of The Darkness, Queen, Def Leppard, Bon Jovi, Guns N’ Roses, Aerosmith, AC/DC, Whitesnake, […]",
-    "imageUrls": [
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/Pixlr_20261203204259884.jpg",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/Pixlr_20261203204259884-768x960.jpg"
-    ],
-    "eventEndDate": "2026-12-14T02:00:00+00:00",
-    "ticketPriceFrom": 0,
-    "ticketPriceTo": 0,
-    "ticketCurrency": "GBP",
-    "subcategory": "The Darkness &#8211; Unofficial Aftershow Party",
-    "primaryCategory": "Theatre",
-    "ticketPriceLabel": "£0"
-  },
-  {
     "title": "Dissonance",
     "date": "Monday, 14 December 2026",
     "eventStartDate": "2026-12-14T19:30:00+00:00",
@@ -17188,6 +17090,52 @@
     "primaryCategory": "Music"
   },
   {
+    "title": "The Fiend Club – A Tribute to Misfits",
+    "date": "Friday, 12 February 2027",
+    "eventStartDate": "2027-02-12T19:30:00+00:00",
+    "url": "https://www.fuelrockclub.co.uk/the-fiend-club/",
+    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/1000031860.jpg",
+    "venue": "Fuel Rock Club",
+    "scrapedAt": "2026-12-14T02:26:12.813Z",
+    "ticketPriceFrom": 11,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£11.00 + booking fee",
+    "details": "Doors 19:30 · Ages: All Ages - 18+ from 10pm -18+ from 10pm",
+    "ticketUrl": "https://www.universe.com/events/the-fiend-club-a-tribute-to-misfits-tickets-P27KJD",
+    "description": "The Fiend Club - A Tribute to Misfits at Fuel Rock Club, Cardiff on 12 February 2027. Find event information and ticket details.",
+    "shortDescription": "The Fiend Club - A Tribute to Misfits at Fuel Rock Club, Cardiff on 12 February 2027. Find event information and ticket details.",
+    "imageUrls": [
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/1000031860.jpg",
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/1000031860-768x1152.jpg"
+    ],
+    "eventEndDate": "2027-02-12T22:30:00+00:00",
+    "subcategory": "The Fiend Club &#8211; A Tribute to Misfits",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "MTMNAE Presents: Holy Coves + Support",
+    "date": "Saturday, 13 February 2027",
+    "eventStartDate": "2027-02-13T19:00:00+00:00",
+    "url": "https://www.fuelrockclub.co.uk/holy-coves/",
+    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/facebook-event-1351707100371069.jpg",
+    "venue": "Fuel Rock Club",
+    "scrapedAt": "2026-12-14T02:26:12.813Z",
+    "ticketPriceFrom": 10,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£10",
+    "details": "Doors 19:00 · Ages: All ages, 18+ from 10pm -18+ from 10pm",
+    "ticketUrl": "https://ticket247.co.uk/Event/holy-coves-plus-special-guests-cardiff-at-fuel-rock-club-cardiff-564612",
+    "description": "Holy Coves play Fuel Rock Club, Cardiff on 13 February 2027 with Freefall UK and Dead Machine Carnival. Explore the show and find ticket details.",
+    "shortDescription": "Holy Coves play Fuel Rock Club, Cardiff on 13 February 2027 with Freefall UK and Dead Machine Carnival. Explore the show and find ticket details.",
+    "imageUrls": [
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/facebook-event-1351707100371069.jpg",
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/facebook-event-1351707100371069-768x768.jpg"
+    ],
+    "ticketPriceTo": 10,
+    "subcategory": "MTMNAE Presents: Holy Coves + Support",
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "Guinness Men's Six Nations 2027: Wales v Ireland",
     "date": "Saturday, 20 February 2027",
     "description": "The biggest rivalries. The biggest atmosphere. Wales at home.",
@@ -17353,38 +17301,6 @@
     "genre": "Events, Football"
   },
   {
-    "title": "The Merry Adventures of Maid Marian",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "Feel the pure joy of Christmas at the Sherman with our festive Main House show, The Merry Adventures of Maid Marian. We all know the story of Robin Hood... but in The Merry Adventures of Maid Marian by Paul Dodgson, you’ll experience it like never before.",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/the-merry-adventures-of-maid-marian/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-13T06:12:34.137Z",
-    "details": "27 Nov 2026 - 2 Jan 2027",
-    "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "60-70%",
-    "availabilityEstimate": 64,
-    "seatingAggregate": {
-      "avgOccupancyPct": 64,
-      "available": 163,
-      "occupied": 289,
-      "total": 452
-    },
-    "popularityScore": 47,
-    "popularityLabel": "Moderate demand",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg"
-    ],
-    "subcategory": "The Merry Adventures of Maid Marian",
-    "ticketPriceFrom": 18,
-    "ticketPriceTo": 38,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£18–£38",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
     "title": "Pinocchio (In English)",
     "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
     "description": "A new version by Jennifer Lunn Welsh translation by Hanna Jarman",
@@ -17401,6 +17317,27 @@
     "ticketPriceFrom": 10,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£10",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
+    "title": "The Merry Adventures of Maid Marian",
+    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
+    "description": "Feel the pure joy of Christmas at the Sherman with our festive Main House show, The Merry Adventures of Maid Marian. We all know the story of Robin Hood... but in The Merry Adventures of Maid Marian by Paul Dodgson, you’ll experience it like never before.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/the-merry-adventures-of-maid-marian/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-13T06:12:34.137Z",
+    "details": "27 Nov 2026 - 2 Jan 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg"
+    ],
+    "subcategory": "The Merry Adventures of Maid Marian",
+    "ticketPriceFrom": 18,
+    "ticketPriceTo": 38,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£18–£38",
     "primaryCategory": "Other",
     "genre": "Christmas"
   },
@@ -17425,26 +17362,6 @@
     "genre": "Christmas"
   },
   {
-    "title": "Monument",
-    "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
-    "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
-    "category": "Made at Sherman",
-    "url": "https://www.shermantheatre.co.uk/event/monument/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-10-24T18:05:24.561Z",
-    "details": "29 Jan - 13 Feb 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg"
-    ],
-    "subcategory": "Monument",
-    "ticketPriceFrom": 20,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£20",
-    "primaryCategory": "Other",
-    "genre": "Made at Sherman"
-  },
-  {
     "title": "Andy Zaltzman: 2026 – The Certifiable History",
     "date": "Friday, 29 January 2027",
     "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
@@ -17463,6 +17380,26 @@
     "ticketPriceLabel": "£25",
     "primaryCategory": "Comedy",
     "genre": "Comedy"
+  },
+  {
+    "title": "Monument",
+    "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
+    "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
+    "category": "Made at Sherman",
+    "url": "https://www.shermantheatre.co.uk/event/monument/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-10-24T18:05:24.561Z",
+    "details": "29 Jan - 13 Feb 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg"
+    ],
+    "subcategory": "Monument",
+    "ticketPriceFrom": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£20",
+    "primaryCategory": "Other",
+    "genre": "Made at Sherman"
   },
   {
     "title": "Jack Skipper: Nothing Heavy",
@@ -18264,55 +18201,6 @@
     ]
   },
   {
-    "title": "Sunday quiz",
-    "date": "Sunday, 13 December 2026",
-    "eventStartDate": "2026-12-13 19:00:00",
-    "url": "https://www.facebook.com/events/3184688741918584/",
-    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3184688741918584",
-    "venue": "Porters Cardiff",
-    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, December 20 2026",
-    "imageUrls": [
-      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3184688741918584",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3184688741918584.webp?v=1797190465996"
-    ],
-    "ticketPriceFrom": 1,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£1",
-    "primaryCategory": "Other"
-  },
-  {
-    "title": "Duncan & Danny’s Christmas Surprise",
-    "date": "Sunday, 13 December 2026",
-    "eventStartDate": "2026-12-13 19:00:00",
-    "url": "https://www.facebook.com/events/983933928110147/",
-    "imageUrl": "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/983933928110147.webp?v=1796757434748",
-    "venue": "Porters Cardiff",
-    "description": "Will it be strange? Almost certainly. Will it be sexy? Maybe. Will it fill you up to the brim with Christmas delight and cheer? We can but hope.\n\nTwo shows each night\nPirate - 7pm | Sex - 8:45pm",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
-    "imageUrls": [
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/983933928110147.webp?v=1796757434748"
-    ],
-    "primaryCategory": "Other"
-  },
-  {
-    "title": "Duncan & Danny’s Christmas Surprise",
-    "date": "Sunday, 13 December 2026",
-    "eventStartDate": "2026-12-13 20:45:00",
-    "url": "https://www.facebook.com/events/1655397772717762/",
-    "imageUrl": "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1655397772717762.webp?v=1796757434749",
-    "venue": "Porters Cardiff",
-    "description": "Will it be strange? Almost certainly. Will it be sexy? Maybe. Will it fill you up to the brim with Christmas delight and cheer? We can but hope.\n\nTwo shows each night\nPirate - 7pm | Sex - 8:45pm",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
-    "imageUrls": [
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1655397772717762.webp?v=1796757434749"
-    ],
-    "primaryCategory": "Other"
-  },
-  {
     "title": "Duncan & Danny’s Christmas Surprise",
     "date": "Monday, 14 December 2026",
     "eventStartDate": "2026-12-14 19:00:00",
@@ -18518,6 +18406,25 @@
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1965487277748984",
       "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1965487277748984.webp?v=1797190466006"
     ],
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Sunday quiz",
+    "date": "Sunday, 20 December 2026",
+    "eventStartDate": "2026-12-20 19:00:00",
+    "url": "https://www.facebook.com/events/3184688741918584/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3184688741918584",
+    "venue": "Porters Cardiff",
+    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
+    "scrapedAt": "2026-12-07T09:54:54.874Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, December 20 2026",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3184688741918584",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3184688741918584.webp?v=1797190465997"
+    ],
+    "ticketPriceFrom": 1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£1",
     "primaryCategory": "Other"
   },
   {
