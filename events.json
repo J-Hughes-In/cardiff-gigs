@@ -4265,20 +4265,20 @@
     "eventStartDate": "2027-04-25T18:30:00.000Z",
     "eventEndDate": "2027-04-25T18:30:00.000Z",
     "description": "Lang Lang is a leading figure in classical music today – as a pianist, educator, and philanthropist, he has become one of the world’s most influential and committed ambassadors for the arts in the 21st century.\n\nEqually happy playing for billions of viewers at the 2008 Olympic Opening Ceremony in Beijing, the 2020 Dubai EXPO Opening Ceremony, the 2024 Reopening of Notre Dame in Paris, or just for a few hundred children in public schools, he is a master of communicating through music.\n\nHeralded by the New York Times as “the hottest artist on the classical music planet,” Lang Lang plays sold-out concerts all over the world. He has formed ongoing collaborations with conductors including Sir Simon Rattle, Gustavo Dudamel, Daniel Barenboim, and Christoph Eschenbach, and performs with all the world’s top orchestras. Lang Lang is known for thinking outside the box and frequently steps into different musical worlds. Millions of viewers watched his performances at the GRAMMY Awards with Metallica, Pharrell Williams, and jazz legend Herbie Hancock.\n\nFor about a decade, Lang Lang has contributed to musical education worldwide. In 2008, he founded the Lang Lang International Music Foundation, aimed at cultivating tomorrow’s top pianists, championing music education at the forefront of technology, and building a young audience through live music experiences. In 2013, Lang Lang was designated by the Secretary-General of the United Nations as a Messenger of Peace, focusing on global education.\n\nLang Lang started playing the piano at age three and gave his first public recital before the age of five. At age nine, he entered Beijing’s Central Music Conservatory and won First Prize at the International Tchaikovsky Competition for Young Musicians at 13. He subsequently went to Philadelphia to study with legendary pianist Gary Graffman at the Curtis Institute of Music. He was seventeen when his big break came, substituting for André Watts at the Gala of the Century, playing Tchaikovsky’s First Piano Concerto with the Chicago Symphony Orchestra under the baton of Christoph Eschenbach: he became an overnight sensation, and the invitations started to pour in.\n\nLang Lang’s boundless drive to attract new audiences to classical music has brought him tremendous recognition: he was presented with the 2010 Crystal Award in Davos and was picked as one of the 250 Young Global Leaders by the World Economic Forum. He is also the recipient of honorary doctorates from the Royal College of Music, the Manhattan School of Music, and New York University. In December 2011, he was honored with the highest prize awarded by the Ministry of Culture of the People’s Republic of China and received the highest civilian honors in Germany (Merit of the Federal Republic of Germany) and France (Medal of the Order of Arts and Letters). In 2016, Lang Lang was invited to the Vatican to perform for Pope Francis. He has also performed for numerous other international dignitaries, including four U.S. presidents and monarchs from many nations.",
-    "availability": "GOOD AVAILABILITY",
-    "availabilityRange": "0-30%",
-    "availabilityEstimate": 15,
+    "availability": "MODERATE AVAILABILITY",
+    "availabilityRange": "31-60%",
+    "availabilityEstimate": 46,
     "seatingAggregate": {
-      "avgOccupancyPct": 15,
-      "minOccupancyPct": 15,
-      "maxOccupancyPct": 15,
+      "avgOccupancyPct": 46,
+      "minOccupancyPct": 46,
+      "maxOccupancyPct": 46,
       "performancesWithData": 1,
       "tierCounts": {
-        "GOOD AVAILABILITY": 1
+        "MODERATE AVAILABILITY": 1
       }
     },
-    "popularityScore": 8,
-    "popularityLabel": "Very low demand",
+    "popularityScore": 26,
+    "popularityLabel": "Low demand",
     "shortDescription": "Mozart, Beethoven, Albéniz, Granados & Liszt",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1786541367792/2250x1038.jpg",
@@ -6425,8 +6425,8 @@
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 76,
-      "totalAvailable": 643,
-      "totalOccupied": 4768,
+      "totalAvailable": 644,
+      "totalOccupied": 4767,
       "performancesWithData": 5
     },
     "popularityScore": 80,
@@ -6554,8 +6554,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 74,
       "minOccupancyPct": 74,
-      "totalAvailable": 273,
-      "totalOccupied": 763,
+      "totalAvailable": 272,
+      "totalOccupied": 764,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -6598,11 +6598,11 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 81,
-      "totalOccupied": 953,
+      "totalAvailable": 82,
+      "totalOccupied": 952,
       "performancesWithData": 1
     },
-    "popularityScore": 47,
+    "popularityScore": 46,
     "popularityLabel": "Moderate demand",
     "description": "A stunning live concert celebrating the music of Celine Dion",
     "shortDescription": "The Celine Experience Starring January Butler A stunning live concert celebrating the music of Celine Dion - brought to the stage in a bold, theatre-scale production. Starring acclaimed vocalist January Butler, The Celine Experience delivers the power, control and pure vocal brilliance that made Celine one of the greatest performers of all time. Backed by a sensational live band and complete with iconic costumes, this is a high-end show with real presence - big vocals, big moments, and just the right amount of drama. From heart-stopping ballads to full-throttle anthems, the show sparkles with the songs everyone knows and loves, including It’s All Coming Back to Me Now, I’m Alive, Think Twice, My Heart Will Go On, That’s the Way It Is, The Power of Love, River Deep, Mountain High and more. Confident, emotional and bold... Exactly how it should be!",
@@ -6815,8 +6815,8 @@
       "avgOccupancyPct": 62,
       "maxOccupancyPct": 62,
       "minOccupancyPct": 62,
-      "totalAvailable": 388,
-      "totalOccupied": 646,
+      "totalAvailable": 390,
+      "totalOccupied": 644,
       "performancesWithData": 1
     },
     "popularityScore": 32,
@@ -6859,8 +6859,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 76,
-      "totalAvailable": 672,
-      "totalOccupied": 2574,
+      "totalAvailable": 666,
+      "totalOccupied": 2580,
       "performancesWithData": 3
     },
     "popularityScore": 60,
@@ -7013,8 +7013,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 249,
-      "totalOccupied": 785,
+      "totalAvailable": 250,
+      "totalOccupied": 784,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -7052,16 +7052,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 69,
+    "availabilityEstimate": 68,
     "seatingAggregate": {
-      "avgOccupancyPct": 69,
-      "maxOccupancyPct": 69,
-      "minOccupancyPct": 69,
-      "totalAvailable": 323,
-      "totalOccupied": 717,
+      "avgOccupancyPct": 68,
+      "maxOccupancyPct": 68,
+      "minOccupancyPct": 68,
+      "totalAvailable": 330,
+      "totalOccupied": 710,
       "performancesWithData": 1
     },
-    "popularityScore": 36,
+    "popularityScore": 35,
     "popularityLabel": "Moderate demand",
     "description": "The ultimate tribute to ABBA comes to Cardiff",
     "shortDescription": "THANK YOU FOR THE MUSIC The Ultimate Tribute to ABBA Calling all Dancing Queens, this is your night to say, Thank you for the Music! This international smash-hit tribute show brings all ABBA’s number one hits to the stage in a production like no other. The hugely popular show, now in its 22nd year, combines the unmistakable harmonies, colourful costumes, and dazzling performances by our all-star cast. Join us for the party of the year, you can dance, you can jive, and have the time of your life as we bring you all the hits, including Waterloo, Dancing Queen, Super Trouper, Mamma Mia, Knowing Me, Knowing You, Gimme, Gimme, Gimme, The Winner Takes It All and many many more! Thank you for the Music! For without a song or a dance what are we! Touring the nation. Tickets on sale now!  This is a tribute show and is no way affiliated with any original artists/estates/management companies or similar shows. Promoter reserves the right to alter the programme.",
@@ -7100,8 +7100,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 72,
-      "totalAvailable": 291,
-      "totalOccupied": 743,
+      "totalAvailable": 289,
+      "totalOccupied": 745,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -7174,8 +7174,8 @@
       "avgOccupancyPct": 27,
       "maxOccupancyPct": 27,
       "minOccupancyPct": 27,
-      "totalAvailable": 758,
-      "totalOccupied": 276,
+      "totalAvailable": 756,
+      "totalOccupied": 278,
       "performancesWithData": 1
     },
     "popularityScore": 15,
@@ -7256,8 +7256,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 75,
-      "totalAvailable": 817,
-      "totalOccupied": 3496,
+      "totalAvailable": 813,
+      "totalOccupied": 3500,
       "performancesWithData": 4
     },
     "popularityScore": 65,
@@ -7535,8 +7535,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 166,
-      "totalOccupied": 874,
+      "totalAvailable": 168,
+      "totalOccupied": 872,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -7696,9 +7696,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 94,
-      "minOccupancyPct": 80,
-      "totalAvailable": 802,
-      "totalOccupied": 5852,
+      "minOccupancyPct": 81,
+      "totalAvailable": 787,
+      "totalOccupied": 5867,
       "performancesWithData": 6
     },
     "popularityScore": 72,
@@ -7966,8 +7966,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 78,
-      "totalAvailable": 1009,
-      "totalOccupied": 4401,
+      "totalAvailable": 1005,
+      "totalOccupied": 4405,
       "performancesWithData": 5
     },
     "popularityScore": 71,
@@ -8235,8 +8235,8 @@
       "avgOccupancyPct": 94,
       "maxOccupancyPct": 94,
       "minOccupancyPct": 94,
-      "totalAvailable": 57,
-      "totalOccupied": 977,
+      "totalAvailable": 58,
+      "totalOccupied": 976,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -8630,8 +8630,8 @@
       "avgOccupancyPct": 57,
       "maxOccupancyPct": 57,
       "minOccupancyPct": 57,
-      "totalAvailable": 448,
-      "totalOccupied": 586,
+      "totalAvailable": 446,
+      "totalOccupied": 588,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -8751,13 +8751,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 277,
-      "totalOccupied": 757,
+      "avgOccupancyPct": 74,
+      "maxOccupancyPct": 74,
+      "minOccupancyPct": 74,
+      "totalAvailable": 274,
+      "totalOccupied": 760,
       "performancesWithData": 1
     },
     "popularityScore": 57,
@@ -8838,8 +8838,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 80,
-      "totalAvailable": 210,
-      "totalOccupied": 824,
+      "totalAvailable": 204,
+      "totalOccupied": 830,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -8920,8 +8920,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 62,
-      "totalAvailable": 1737,
-      "totalOccupied": 3673,
+      "totalAvailable": 1735,
+      "totalOccupied": 3675,
       "performancesWithData": 5
     },
     "popularityScore": 58,
@@ -9006,7 +9006,7 @@
       "totalOccupied": 984,
       "performancesWithData": 1
     },
-    "popularityScore": 79,
+    "popularityScore": 78,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to An Audience With Aggers And Tuffers  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Whether it's a last gasp winner against Nepal, the demolition of Sri Lanka, or falling just short against India, the T20 World Cup showed us that it's never dull talking about English cricket! You won’t want to miss cricket legends Jonathan \"Aggers\" Agnew and Phil \"Tuffers\" Tufnell, as they return to the stage for their unmissable 2027 tour. \n\nAggers, the iconic BBC cricket correspondent and beloved voice of Test Match Special for over 30 years, will charm you with his sharp wit, impeccable anecdotes and his trademark insider's eye on the game we love. \n\nTuffers, former England spin bowler, King of the Jungle, and one of British sport's great characters, will have you in stitches with outrageous tales from his maverick playing days and his second life as one of the nation's favourite media personalities. \n\nTogether, they'll dissect it all: the highs, the lows, the howlers and the heroes. From how Stokes & McCullum will tackle a home summer of tests against New Zealand, India and Pakistan, to the future of English cricket., and from the commentary box to the jungle, no stone will go unturned, and no question is off limits. \n\nWhether you're a die-hard cricket fan or simply after a brilliant night out, Aggers and Tuffers will not disappoint.  \n\nAge restriction: 12+",
@@ -9194,8 +9194,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 156,
-      "totalOccupied": 878,
+      "totalAvailable": 158,
+      "totalOccupied": 876,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -9607,9 +9607,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 73,
-      "minOccupancyPct": 59,
-      "totalAvailable": 1095,
-      "totalOccupied": 2011,
+      "minOccupancyPct": 60,
+      "totalAvailable": 1084,
+      "totalOccupied": 2022,
       "performancesWithData": 3
     },
     "popularityScore": 46,
@@ -9690,8 +9690,8 @@
       "avgOccupancyPct": 12,
       "maxOccupancyPct": 12,
       "minOccupancyPct": 12,
-      "totalAvailable": 913,
-      "totalOccupied": 121,
+      "totalAvailable": 911,
+      "totalOccupied": 123,
       "performancesWithData": 1
     },
     "popularityScore": 9,
@@ -9778,8 +9778,8 @@
       "avgOccupancyPct": 32,
       "maxOccupancyPct": 32,
       "minOccupancyPct": 32,
-      "totalAvailable": 702,
-      "totalOccupied": 332,
+      "totalAvailable": 699,
+      "totalOccupied": 335,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -9822,8 +9822,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 87,
-      "totalAvailable": 134,
-      "totalOccupied": 900,
+      "totalAvailable": 132,
+      "totalOccupied": 902,
       "performancesWithData": 1
     },
     "popularityScore": 74,
@@ -9951,8 +9951,8 @@
       "avgOccupancyPct": 62,
       "maxOccupancyPct": 62,
       "minOccupancyPct": 62,
-      "totalAvailable": 398,
-      "totalOccupied": 636,
+      "totalAvailable": 395,
+      "totalOccupied": 639,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -10415,8 +10415,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 435,
-      "totalOccupied": 599,
+      "totalAvailable": 431,
+      "totalOccupied": 603,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -11638,8 +11638,8 @@
       "avgOccupancyPct": 41,
       "maxOccupancyPct": 41,
       "minOccupancyPct": 41,
-      "totalAvailable": 613,
-      "totalOccupied": 421,
+      "totalAvailable": 611,
+      "totalOccupied": 423,
       "performancesWithData": 1
     },
     "popularityScore": 29,
@@ -15017,15 +15017,11 @@
     "venue": "Cardiff SU",
     "scrapedAt": "2026-06-24T10:53:56.725Z",
     "imageUrl": "https://www.cardiffstudents.com/asset/Event/6033/6ff3f849_Florence-Black-Edited-Matt-Higgs-3325-2.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit",
-    "shortDescription": "universe: florence-black-tickets-03NRF6",
-    "description": "universe: florence-black-tickets-03NRF6",
     "imageUrls": [
       "https://www.cardiffstudents.com/asset/Event/6033/6ff3f849_Florence-Black-Edited-Matt-Higgs-3325-2.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit"
     ],
-    "ticketPriceFrom": 1.2,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£1.20",
-    "primaryCategory": "Music"
+    "primaryCategory": "Music",
+    "description": "universe: florence-black-tickets-03NRF6"
   },
   {
     "title": "Alestorm",
@@ -15035,12 +15031,11 @@
     "venue": "Cardiff SU",
     "scrapedAt": "2026-07-24T10:06:15.869Z",
     "imageUrl": "https://www.cardiffstudents.com/asset/Event/6033/alestorm_bandphoto-horizontal.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit",
-    "shortDescription": "universe: alestorm-tickets-J7T0YR",
-    "description": "universe: alestorm-tickets-J7T0YR",
     "imageUrls": [
       "https://www.cardiffstudents.com/asset/Event/6033/alestorm_bandphoto-horizontal.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit"
     ],
-    "primaryCategory": "Music"
+    "primaryCategory": "Music",
+    "description": "universe: alestorm-tickets-J7T0YR"
   },
   {
     "title": "Wage War",
@@ -15050,12 +15045,11 @@
     "venue": "Cardiff SU",
     "scrapedAt": "2026-05-28T11:32:08.295Z",
     "imageUrl": "https://www.cardiffstudents.com/asset/Event/6033/Photo-Jan-04-2026-12-09-27-AM.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit",
-    "shortDescription": "universe: wage-war-tickets-4TL7JY",
-    "description": "universe: wage-war-tickets-4TL7JY",
     "imageUrls": [
       "https://www.cardiffstudents.com/asset/Event/6033/Photo-Jan-04-2026-12-09-27-AM.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit"
     ],
-    "primaryCategory": "Music"
+    "primaryCategory": "Music",
+    "description": "universe: wage-war-tickets-4TL7JY"
   },
   {
     "title": "Holly Humberstone",
@@ -16982,29 +16976,6 @@
     "ticketPriceLabel": "£17.50"
   },
   {
-    "title": "Dissonance",
-    "date": "Monday, 14 December 2026",
-    "eventStartDate": "2026-12-14T19:30:00+00:00",
-    "url": "https://www.fuelrockclub.co.uk/dissonance/",
-    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/IMG_4446-scaled.jpeg",
-    "venue": "Fuel Rock Club",
-    "scrapedAt": "2026-12-07T09:51:02.526Z",
-    "ticketPriceFrom": 5.5,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£5.50 + booking fee",
-    "details": "Doors 19:30 · Ages: All ages -18+ from 10pm",
-    "ticketUrl": "https://www.universe.com/events/dissonance-tickets-VGRXNZ",
-    "description": "Dissonance at Fuel Rock Club, Cardiff on 14 December 2026. Find event information and ticket details.",
-    "shortDescription": "Dissonance at Fuel Rock Club, Cardiff on 14 December 2026. Find event information and ticket details.",
-    "imageUrls": [
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/IMG_4446-scaled.jpeg",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/IMG_4446-768x1086.jpeg"
-    ],
-    "eventEndDate": "2026-12-14T22:30:00+00:00",
-    "subcategory": "Dissonance",
-    "primaryCategory": "Music"
-  },
-  {
     "title": "Liberation",
     "date": "Thursday, 17 December 2026",
     "eventStartDate": "2026-12-17T19:00:00+00:00",
@@ -17259,6 +17230,29 @@
     "primaryCategory": "Theatre"
   },
   {
+    "title": "Exist Mortal",
+    "date": "Thursday, 18 February 2027",
+    "eventStartDate": "2027-02-18T19:30:00+00:00",
+    "url": "https://www.fuelrockclub.co.uk/exist-mortal/",
+    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/IMG_4590-scaled.jpeg",
+    "venue": "Fuel Rock Club",
+    "scrapedAt": "2026-12-15T04:12:59.161Z",
+    "ticketPriceFrom": 11,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£11.00 + booking fee",
+    "details": "Doors 19:30 · Ages: All ages, 18+ after 10pm -18+ from 10pm",
+    "ticketUrl": "https://www.universe.com/events/exist-mortal-tickets-FNRDW2",
+    "description": "Exist Mortal at Fuel Rock Club, Cardiff on 18 February 2027. Find event information and ticket details.",
+    "shortDescription": "Exist Mortal at Fuel Rock Club, Cardiff on 18 February 2027. Find event information and ticket details.",
+    "imageUrls": [
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/IMG_4590-scaled.jpeg",
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/12/IMG_4590-768x512.jpeg"
+    ],
+    "eventEndDate": "2027-02-18T22:30:00+00:00",
+    "subcategory": "Exist Mortal",
+    "primaryCategory": "Music"
+  },
+  {
     "title": "Guinness Men's Six Nations 2027: Wales v Ireland",
     "date": "Saturday, 20 February 2027",
     "description": "The biggest rivalries. The biggest atmosphere. Wales at home.",
@@ -17424,47 +17418,6 @@
     "genre": "Events, Football"
   },
   {
-    "title": "Pinocchio (In English)",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "A new version by Jennifer Lunn Welsh translation by Hanna Jarman",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/pinocchio-2/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-13T06:12:34.137Z",
-    "details": "23 Nov 2026 - 2 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg"
-    ],
-    "subcategory": "Pinocchio (In English)",
-    "ticketPriceFrom": 10,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£10",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
-    "title": "The Merry Adventures of Maid Marian",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "Feel the pure joy of Christmas at the Sherman with our festive Main House show, The Merry Adventures of Maid Marian. We all know the story of Robin Hood... but in The Merry Adventures of Maid Marian by Paul Dodgson, you’ll experience it like never before.",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/the-merry-adventures-of-maid-marian/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-13T06:12:34.137Z",
-    "details": "27 Nov 2026 - 2 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg"
-    ],
-    "subcategory": "The Merry Adventures of Maid Marian",
-    "ticketPriceFrom": 18,
-    "ticketPriceTo": 38,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£18–£38",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
     "title": "Pinocchio (In Welsh)",
     "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
     "description": "A new version by Jennifer Lunn Welsh translation by Hanna Jarman",
@@ -17485,26 +17438,6 @@
     "genre": "Christmas"
   },
   {
-    "title": "Monument",
-    "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
-    "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
-    "category": "Made at Sherman",
-    "url": "https://www.shermantheatre.co.uk/event/monument/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-10-24T18:05:24.561Z",
-    "details": "29 Jan - 13 Feb 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg"
-    ],
-    "subcategory": "Monument",
-    "ticketPriceFrom": 20,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£20",
-    "primaryCategory": "Other",
-    "genre": "Made at Sherman"
-  },
-  {
     "title": "Andy Zaltzman: 2026 – The Certifiable History",
     "date": "Friday, 29 January 2027",
     "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
@@ -17523,6 +17456,26 @@
     "ticketPriceLabel": "£25",
     "primaryCategory": "Comedy",
     "genre": "Comedy"
+  },
+  {
+    "title": "Monument",
+    "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
+    "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
+    "category": "Made at Sherman",
+    "url": "https://www.shermantheatre.co.uk/event/monument/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-10-24T18:05:24.561Z",
+    "details": "29 Jan - 13 Feb 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/16x9-1272x954.jpg"
+    ],
+    "subcategory": "Monument",
+    "ticketPriceFrom": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£20",
+    "primaryCategory": "Other",
+    "genre": "Made at Sherman"
   },
   {
     "title": "Jack Skipper: Nothing Heavy",
@@ -17910,23 +17863,6 @@
     ],
     "eventStartDate": "2026-11-30T19:30:00+0000",
     "eventEndDate": "2026-12-30T22:30:00+0000",
-    "primaryCategory": "Other"
-  },
-  {
-    "title": "Christmas - The Candlelight Concert",
-    "date": "2026-12-14",
-    "startTime": "",
-    "venue": "Llandaff Cathedral",
-    "url": "https://www.ents24.com/cardiff-events/llandaff-cathedral/christmas-the-candlelight-concert/7377123",
-    "description": "Official tickets and information for Christmas - The Candlelight Concert at Llandaff Cathedral from Ents24 - rated Excellent on Trustpilot.",
-    "imageUrl": "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg?auto=format&crop=faces&w=630&h=315",
-    "performerNames": [],
-    "scrapedAt": "2026-10-03T10:44:38.049Z",
-    "shortDescription": "Official tickets and information for Christmas - The Candlelight Concert at Llandaff Cathedral from Ents24 - rated Excellent on Trustpilot.",
-    "imageUrls": [
-      "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg?auto=format&crop=faces&w=630&h=315",
-      "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg"
-    ],
     "primaryCategory": "Other"
   },
   {
@@ -18485,38 +18421,6 @@
     "musicGenres": [
       "Jazz"
     ]
-  },
-  {
-    "title": "Duncan & Danny’s Christmas Surprise",
-    "date": "Monday, 14 December 2026",
-    "eventStartDate": "2026-12-14 19:00:00",
-    "url": "https://www.facebook.com/events/1479338214117644/",
-    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1479338214117644",
-    "venue": "Porters Cardiff",
-    "description": "Will it be strange? Almost certainly. Will it be sexy? Maybe. Will it fill you up to the brim with Christmas delight and cheer? We can but hope.\n\nTwo shows each night\nPirate - 7pm | Sex - 8:45pm",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Monday, December 14 2026",
-    "imageUrls": [
-      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1479338214117644",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1479338214117644.webp?v=1797190466001"
-    ],
-    "primaryCategory": "Other"
-  },
-  {
-    "title": "Duncan & Danny’s Christmas Surprise",
-    "date": "Monday, 14 December 2026",
-    "eventStartDate": "2026-12-14 20:45:00",
-    "url": "https://www.facebook.com/events/5181146938779432/",
-    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5181146938779432",
-    "venue": "Porters Cardiff",
-    "description": "Will it be strange? Almost certainly. Will it be sexy? Maybe. Will it fill you up to the brim with Christmas delight and cheer? We can but hope.\n\nTwo shows each night\nPirate - 7pm | Sex - 8:45pm",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Monday, December 14 2026",
-    "imageUrls": [
-      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5181146938779432",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/5181146938779432.webp?v=1797278686223"
-    ],
-    "primaryCategory": "Other"
   },
   {
     "title": "Open Mic Night",
