@@ -1977,22 +1977,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 23,
-    "ticketPriceTo": 23,
+    "ticketPriceTo": 40,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£23"
+    "ticketPriceLabel": "£23–£40"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -6923,7 +6923,7 @@
         "availabilityEstimate": 76
       }
     ],
-    "popularityScore": 53,
+    "popularityScore": 52,
     "popularityLabel": "High demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1788874854054/Hadestown_Cardiff_Onsale_1280x960.jpg",
@@ -8159,8 +8159,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 97,
       "minOccupancyPct": 77,
-      "totalAvailable": 715,
-      "totalOccupied": 4695,
+      "totalAvailable": 716,
+      "totalOccupied": 4694,
       "performancesWithData": 5
     },
     "popularityScore": 68,
@@ -8380,7 +8380,7 @@
       "totalOccupied": 998,
       "performancesWithData": 1
     },
-    "popularityScore": 67,
+    "popularityScore": 66,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Murder, She Didn't Write at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Don your deerstalker, grab your magnifying glass and get your ‘finger of suspicion’ at the ready Cardiff! Degrees of Error, are bringing their multiple sell-out show for your sleuthing pleasure.\n\nThey’ll create a classic murder mystery on-the-spot in this ingenious improvised comedy. You, the audience, become the author as the cast act out your very own Agatha Christie-inspired masterpiece live on stage. At each show this extraordinarily talented company use audience suggestions to create a unique, original and extremely comical murder mystery just for you. All you have to do... is solve it!\n\nMs Gold poisoned at a synchronised swimming gala? Dr Blue exploded by cannon during a hot air balloon race? Professor Violet crushed to death at a Love Island recoupling? You decide!\n\nBut will you guess whodunnit before the killer is revealed?",
@@ -8417,8 +8417,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 249,
-      "totalOccupied": 788,
+      "totalAvailable": 251,
+      "totalOccupied": 786,
       "performancesWithData": 1
     },
     "popularityScore": 52,
@@ -10654,8 +10654,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 63,
-      "totalAvailable": 1724,
-      "totalOccupied": 3686,
+      "totalAvailable": 1722,
+      "totalOccupied": 3688,
       "performancesWithData": 5
     },
     "popularityScore": 59,
@@ -12313,8 +12313,8 @@
       "avgOccupancyPct": 36,
       "maxOccupancyPct": 36,
       "minOccupancyPct": 36,
-      "totalAvailable": 659,
-      "totalOccupied": 375,
+      "totalAvailable": 661,
+      "totalOccupied": 373,
       "performancesWithData": 1
     },
     "popularityScore": 23,
@@ -17459,67 +17459,6 @@
     "genre": "Events, Football"
   },
   {
-    "title": "Pinocchio (In English)",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "A new version by Jennifer Lunn Welsh translation by Hanna Jarman",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/pinocchio-2/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-15T08:17:50.244Z",
-    "details": "23 Nov 2026 - 2 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg"
-    ],
-    "subcategory": "Pinocchio (In English)",
-    "ticketPriceFrom": 10,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£10",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
-    "title": "The Merry Adventures of Maid Marian",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "Feel the pure joy of Christmas at the Sherman with our festive Main House show, The Merry Adventures of Maid Marian. We all know the story of Robin Hood... but in The Merry Adventures of Maid Marian by Paul Dodgson, you’ll experience it like never before.",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/the-merry-adventures-of-maid-marian/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-15T08:17:50.244Z",
-    "details": "27 Nov 2026 - 2 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/328merryadventuresmaidmarian27112026kirstenmcternan-1272x954.jpg"
-    ],
-    "subcategory": "The Merry Adventures of Maid Marian",
-    "ticketPriceFrom": 18,
-    "ticketPriceTo": 38,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£18–£38",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
-    "title": "Pinocchio (In Welsh)",
-    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
-    "description": "A new version by Jennifer Lunn Welsh translation by Hanna Jarman",
-    "category": "Christmas",
-    "url": "https://www.shermantheatre.co.uk/event/pinocchio-2-copy/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-12-13T06:12:34.137Z",
-    "details": "23 Nov 2026 - 2 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2025/12/3-Pinocchio-at-the-Sherman-Theatre.-Photo-by-Mark-Douet-3Q9A6103.jpg"
-    ],
-    "subcategory": "Pinocchio (In Welsh)",
-    "ticketPriceFrom": 10,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£10",
-    "primaryCategory": "Other",
-    "genre": "Christmas"
-  },
-  {
     "title": "Monument",
     "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
     "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
@@ -17638,6 +17577,66 @@
     "ticketPriceLabel": "£19.50",
     "primaryCategory": "Theatre",
     "genre": "Drama"
+  },
+  {
+    "title": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "date": "Wednesday, 10 March 2027",
+    "description": "A funny, heart-warming, brand new show from Shôn Dale-Jones about the pursuit of optimism that will leave you a little more determined to feel hopeful - a joyous mix of theatre, storytelling, and stand-up comedy from this BBC award-winning writer.",
+    "category": "Theatre",
+    "url": "https://www.shermantheatre.co.uk/event/shon-dale-jones-the-office-of-eternal-optimism/",
+    "imageUrl": "",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-16T03:39:21.554Z",
+    "details": "9 & 10 Mar 2027",
+    "subcategory": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£20",
+    "primaryCategory": "Theatre",
+    "genre": "Theatre"
+  },
+  {
+    "title": "Macbeth",
+    "date": "Friday, 12 March 2027 – Saturday, 27 March 2027",
+    "description": "Ambition knows no limits in a digital world designed to reward outrage and spectacle. Francesca Goodridge brings Shakespeare's tale of power, manipulation, and self-mythology crashing into today's manosphere.",
+    "category": "Made at Sherman",
+    "url": "https://www.shermantheatre.co.uk/event/macbeth/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/Sh27_Website_Desktop_MacbethRe-1272x843.png",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-16T03:39:21.554Z",
+    "details": "12-27 Mar 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/Sh27_Website_Desktop_MacbethRe-1272x843.png"
+    ],
+    "subcategory": "Macbeth",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 36,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£36",
+    "primaryCategory": "Other",
+    "genre": "Made at Sherman"
+  },
+  {
+    "title": "The Mab",
+    "date": "Wednesday, 7 April 2027 – Friday, 9 April 2027",
+    "description": "Journey through the magical stories of the Mabinogi with live music, puppetry and illusion in a new action-packed stage production.",
+    "category": "Family",
+    "url": "https://www.shermantheatre.co.uk/event/y-mab/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/MAB-1080x566-LANDSCAPE-FACEBOOK-IMAGE.png",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-16T03:39:21.554Z",
+    "details": "7-9 Apr 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/MAB-1080x566-LANDSCAPE-FACEBOOK-IMAGE.png"
+    ],
+    "subcategory": "The Mab",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£20",
+    "primaryCategory": "Family",
+    "genre": "Family"
   },
   {
     "title": "Housemates",
@@ -17829,6 +17828,27 @@
     "ticketPriceFrom": 12,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£12",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
+    "title": "Treasure Island",
+    "date": "Friday, 26 November 2027 – Friday, 31 December 2027",
+    "description": "Set sail on the adventure of a lifetime as you join Ianto on his swashbuckling voyage of discovery. Batten down the hatches for an adventure crammed with double-crossing pirates, parrots, sword fights, mermaids, rum and a dash of danger.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/treasure-islandish/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-16T03:39:21.554Z",
+    "details": "26 Nov - 31 Dec 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "Treasure Island",
+    "ticketPriceFrom": 18,
+    "ticketPriceTo": 38,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£18–£38",
     "primaryCategory": "Other",
     "genre": "Christmas"
   },
