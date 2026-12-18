@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T14:27:20.011Z",
+  "generatedAt": "2026-12-18T16:52:05.513Z",
   "run": {
     "mode": "full",
-    "durationMs": 2532321,
+    "durationMs": 2579765,
     "scrapersAttempted": 19,
     "scrapersTotal": 19
   },
   "totals": {
-    "previousEvents": 726,
-    "currentEvents": 722,
-    "change": -4,
+    "previousEvents": 722,
+    "currentEvents": 724,
+    "change": 2,
     "newEvents": 3
   },
   "summary": {
@@ -35,9 +35,9 @@
       "currentCount": 3,
       "change": 0,
       "lastSuccess": "2026-12-18T11:13:46.357Z",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "attempts": 1,
-      "durationMs": 45960,
+      "durationMs": 45906,
       "error": null
     },
     {
@@ -50,9 +50,9 @@
       "currentCount": 6,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 84,
+      "consecutiveFailures": 85,
       "attempts": 1,
-      "durationMs": 503,
+      "durationMs": 1143,
       "error": null
     },
     {
@@ -64,10 +64,10 @@
       "previousCount": 2,
       "currentCount": 2,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3119,
+      "durationMs": 3111,
       "error": null
     },
     {
@@ -79,10 +79,10 @@
       "previousCount": 16,
       "currentCount": 16,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1968,
+      "durationMs": 1996,
       "error": null
     },
     {
@@ -90,14 +90,14 @@
       "venue": "Clwb Ifor Bach",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 77,
-      "previousCount": 77,
-      "currentCount": 76,
-      "change": -1,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "eventsReturned": 79,
+      "previousCount": 76,
+      "currentCount": 78,
+      "change": 2,
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1070,
+      "durationMs": 1068,
       "error": null
     },
     {
@@ -109,10 +109,10 @@
       "previousCount": 79,
       "currentCount": 79,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 15292,
+      "durationMs": 15140,
       "error": null
     },
     {
@@ -124,10 +124,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5346,
+      "durationMs": 5245,
       "error": null
     },
     {
@@ -139,10 +139,10 @@
       "previousCount": 1,
       "currentCount": 1,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2296,
+      "durationMs": 2610,
       "error": null
     },
     {
@@ -154,10 +154,10 @@
       "previousCount": 17,
       "currentCount": 17,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 35660,
+      "durationMs": 35415,
       "error": null
     },
     {
@@ -169,10 +169,10 @@
       "previousCount": 133,
       "currentCount": 133,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 743630,
+      "durationMs": 744861,
       "error": null
     },
     {
@@ -184,10 +184,10 @@
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1495,
+      "durationMs": 1847,
       "error": null
     },
     {
@@ -199,10 +199,10 @@
       "previousCount": 9,
       "currentCount": 9,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4225,
+      "durationMs": 3714,
       "error": null
     },
     {
@@ -211,13 +211,13 @@
       "status": "ok",
       "dataFrom": "this-run",
       "eventsReturned": 18,
-      "previousCount": 21,
+      "previousCount": 18,
       "currentCount": 18,
-      "change": -3,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "change": 0,
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 364249,
+      "durationMs": 364518,
       "error": null
     },
     {
@@ -229,10 +229,10 @@
       "previousCount": 7,
       "currentCount": 7,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3283,
+      "durationMs": 19675,
       "error": null
     },
     {
@@ -244,10 +244,10 @@
       "previousCount": 20,
       "currentCount": 20,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1476,
+      "durationMs": 1097,
       "error": null
     },
     {
@@ -259,10 +259,10 @@
       "previousCount": 80,
       "currentCount": 80,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 8224,
+      "durationMs": 8230,
       "error": null
     },
     {
@@ -274,10 +274,10 @@
       "previousCount": 51,
       "currentCount": 51,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2782,
+      "durationMs": 2699,
       "error": null
     },
     {
@@ -289,10 +289,10 @@
       "previousCount": 67,
       "currentCount": 67,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7244,
+      "durationMs": 7634,
       "error": null
     },
     {
@@ -304,10 +304,10 @@
       "previousCount": 107,
       "currentCount": 107,
       "change": 0,
-      "lastSuccess": "2026-12-18T14:27:20.011Z",
+      "lastSuccess": "2026-12-18T16:52:05.513Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5183,
+      "durationMs": 4124,
       "error": null
     }
   ]
