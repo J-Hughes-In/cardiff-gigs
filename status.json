@@ -1,28 +1,26 @@
 {
-  "generatedAt": "2026-12-20T23:04:17.972Z",
+  "generatedAt": "2026-12-21T12:30:31.248Z",
   "run": {
     "mode": "full",
-    "durationMs": 2882983,
+    "durationMs": 2920109,
     "scrapersAttempted": 19,
     "scrapersTotal": 19
   },
   "totals": {
     "previousEvents": 720,
-    "currentEvents": 720,
-    "change": 0,
-    "newEvents": 0
+    "currentEvents": 717,
+    "change": -3,
+    "newEvents": 3
   },
   "summary": {
-    "ok": 15,
+    "ok": 17,
     "degraded": 0,
-    "empty": 4,
+    "empty": 2,
     "unknown": 0,
     "failed": 0,
     "notRun": 0
   },
   "alerts": [
-    "Depot Cardiff (Depot): empty; last succeeded 2026-12-20T18:57:50.119Z",
-    "Fuel Rock Club (Fuel): empty; last succeeded 2026-12-20T18:57:50.119Z",
     "CultVR (CultVR): empty; last succeeded 2026-12-18T23:33:19.734Z",
     "Paradise Garden (Paradise Garden): empty; last succeeded 2026-11-30T23:43:39.851Z"
   ],
@@ -37,39 +35,9 @@
       "currentCount": 3,
       "change": 0,
       "lastSuccess": "2026-12-18T23:33:19.734Z",
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "attempts": 1,
-      "durationMs": 45687,
-      "error": null
-    },
-    {
-      "scraper": "Depot",
-      "venue": "Depot Cardiff",
-      "status": "empty",
-      "dataFrom": "preserved-from-earlier-run",
-      "eventsReturned": 0,
-      "previousCount": 77,
-      "currentCount": 77,
-      "change": 0,
-      "lastSuccess": "2026-12-20T18:57:50.119Z",
-      "consecutiveFailures": 1,
-      "attempts": 1,
-      "durationMs": 23639,
-      "error": null
-    },
-    {
-      "scraper": "Fuel",
-      "venue": "Fuel Rock Club",
-      "status": "empty",
-      "dataFrom": "preserved-from-earlier-run",
-      "eventsReturned": 0,
-      "previousCount": 12,
-      "currentCount": 12,
-      "change": 0,
-      "lastSuccess": "2026-12-20T18:57:50.119Z",
-      "consecutiveFailures": 1,
-      "attempts": 1,
-      "durationMs": 47132,
+      "durationMs": 45768,
       "error": null
     },
     {
@@ -82,9 +50,9 @@
       "currentCount": 6,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 97,
+      "consecutiveFailures": 98,
       "attempts": 1,
-      "durationMs": 767,
+      "durationMs": 500,
       "error": null
     },
     {
@@ -96,10 +64,10 @@
       "previousCount": 2,
       "currentCount": 2,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2939,
+      "durationMs": 2990,
       "error": null
     },
     {
@@ -111,10 +79,10 @@
       "previousCount": 15,
       "currentCount": 15,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2237,
+      "durationMs": 2449,
       "error": null
     },
     {
@@ -126,10 +94,40 @@
       "previousCount": 86,
       "currentCount": 86,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1415,
+      "durationMs": 1123,
+      "error": null
+    },
+    {
+      "scraper": "Depot",
+      "venue": "Depot Cardiff",
+      "status": "ok",
+      "dataFrom": "this-run",
+      "eventsReturned": 79,
+      "previousCount": 77,
+      "currentCount": 77,
+      "change": 0,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
+      "consecutiveFailures": 0,
+      "attempts": 1,
+      "durationMs": 14970,
+      "error": null
+    },
+    {
+      "scraper": "Fuel",
+      "venue": "Fuel Rock Club",
+      "status": "ok",
+      "dataFrom": "this-run",
+      "eventsReturned": 12,
+      "previousCount": 12,
+      "currentCount": 12,
+      "change": 0,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
+      "consecutiveFailures": 0,
+      "attempts": 1,
+      "durationMs": 5984,
       "error": null
     },
     {
@@ -137,14 +135,14 @@
       "venue": "Jacobs Basement",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 1,
+      "eventsReturned": 2,
       "previousCount": 1,
-      "currentCount": 1,
-      "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "currentCount": 2,
+      "change": 1,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2810,
+      "durationMs": 3693,
       "error": null
     },
     {
@@ -156,10 +154,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 20121,
+      "durationMs": 22692,
       "error": null
     },
     {
@@ -171,10 +169,10 @@
       "previousCount": 133,
       "currentCount": 133,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 810333,
+      "durationMs": 828350,
       "error": null
     },
     {
@@ -182,14 +180,14 @@
       "venue": "Porters Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 15,
+      "eventsReturned": 13,
       "previousCount": 15,
-      "currentCount": 15,
-      "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "currentCount": 13,
+      "change": -2,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2398,
+      "durationMs": 2002,
       "error": null
     },
     {
@@ -201,10 +199,10 @@
       "previousCount": 9,
       "currentCount": 9,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4773,
+      "durationMs": 4149,
       "error": null
     },
     {
@@ -216,10 +214,10 @@
       "previousCount": 24,
       "currentCount": 24,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 673650,
+      "durationMs": 674319,
       "error": null
     },
     {
@@ -231,10 +229,10 @@
       "previousCount": 6,
       "currentCount": 6,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4833,
+      "durationMs": 3564,
       "error": null
     },
     {
@@ -246,10 +244,10 @@
       "previousCount": 20,
       "currentCount": 20,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 766,
+      "durationMs": 1384,
       "error": null
     },
     {
@@ -261,10 +259,10 @@
       "previousCount": 79,
       "currentCount": 79,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5597,
+      "durationMs": 8264,
       "error": null
     },
     {
@@ -276,10 +274,10 @@
       "previousCount": 50,
       "currentCount": 50,
       "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7791,
+      "durationMs": 7876,
       "error": null
     },
     {
@@ -287,14 +285,14 @@
       "venue": "Utilita Arena Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 66,
+      "eventsReturned": 65,
       "previousCount": 66,
-      "currentCount": 66,
-      "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "currentCount": 65,
+      "change": -1,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7039,
+      "durationMs": 7727,
       "error": null
     },
     {
@@ -302,14 +300,14 @@
       "venue": "Wales Millennium Centre",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 106,
+      "eventsReturned": 105,
       "previousCount": 106,
-      "currentCount": 106,
-      "change": 0,
-      "lastSuccess": "2026-12-20T23:04:17.972Z",
+      "currentCount": 105,
+      "change": -1,
+      "lastSuccess": "2026-12-21T12:30:31.248Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5780,
+      "durationMs": 5956,
       "error": null
     }
   ]
