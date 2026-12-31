@@ -1306,6 +1306,28 @@
     "date": "Thursday, 28 January 2027"
   },
   {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "BARRYLESQUE (OH! It's A Parody!)",
     "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
     "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
@@ -1323,18 +1345,12 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 3,
+      "performancesWithData": 2,
       "tierCounts": {
-        "SOLD OUT": 3
+        "SOLD OUT": 2
       }
     },
     "performances": [
-      {
-        "date": "Thu 31 Dec 2026, 3:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
       {
         "date": "Fri 1 Jan 2027, 8:30pm",
         "availability": "SOLD OUT",
@@ -1360,28 +1376,6 @@
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£3",
     "primaryCategory": "Comedy"
-  },
-  {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
   },
   {
     "title": "Matilda the Musical",
@@ -2639,7 +2633,7 @@
         "availabilityEstimate": 76
       }
     ],
-    "popularityScore": 57,
+    "popularityScore": 56,
     "popularityLabel": "High demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1798020499808/CHIC-202611-CDF-Mica-63504SA-1280x960-1280x960.jpg",
@@ -5094,7 +5088,7 @@
         "availabilityEstimate": 76
       }
     ],
-    "popularityScore": 59,
+    "popularityScore": 58,
     "popularityLabel": "High demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1788874854054/Hadestown_Cardiff_Onsale_1280x960.jpg",
@@ -6487,17 +6481,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/1jTPVBizXbF66vdHZncBJC/597a9df52dac5e922c676545771bd766/1080x1080_Cardiff_B_TB_V2.jpg?w=2048&fm=webp&q=75"
     ],
     "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "90-100%",
-    "availabilityEstimate": 90,
+    "availabilityRange": "80-90%",
+    "availabilityEstimate": 89,
     "seatingAggregate": {
-      "avgOccupancyPct": 90,
-      "maxOccupancyPct": 94,
+      "avgOccupancyPct": 89,
+      "maxOccupancyPct": 90,
       "minOccupancyPct": 86,
-      "totalAvailable": 445,
-      "totalOccupied": 3883,
-      "performancesWithData": 4
+      "totalAvailable": 372,
+      "totalOccupied": 2874,
+      "performancesWithData": 3
     },
-    "popularityScore": 59,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
@@ -6614,8 +6608,8 @@
       "avgOccupancyPct": 83,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 83,
-      "totalAvailable": 178,
-      "totalOccupied": 858,
+      "totalAvailable": 175,
+      "totalOccupied": 861,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -6787,8 +6781,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 233,
-      "totalOccupied": 803,
+      "totalAvailable": 231,
+      "totalOccupied": 805,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -6826,16 +6820,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 75,
+    "availabilityEstimate": 76,
     "seatingAggregate": {
-      "avgOccupancyPct": 75,
-      "maxOccupancyPct": 75,
-      "minOccupancyPct": 75,
-      "totalAvailable": 258,
-      "totalOccupied": 779,
+      "avgOccupancyPct": 76,
+      "maxOccupancyPct": 76,
+      "minOccupancyPct": 76,
+      "totalAvailable": 252,
+      "totalOccupied": 785,
       "performancesWithData": 1
     },
-    "popularityScore": 37,
+    "popularityScore": 38,
     "popularityLabel": "Moderate demand",
     "description": "Introduced and conducted by Michael Bell MBE",
     "shortDescription": "Following a sell-out show in January 2026, CPO returns to the New Theatre with another programme of great music from the movies. This year’s selection includes music from Gladiator, UP!, Jurassic Park, Singin’ in the Rain, Cinema Paradiso, Star Wars, The Godfather, James Bond and more.",
@@ -6919,8 +6913,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 74,
-      "totalAvailable": 677,
-      "totalOccupied": 2569,
+      "totalAvailable": 673,
+      "totalOccupied": 2573,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -6996,8 +6990,8 @@
       "avgOccupancyPct": 94,
       "maxOccupancyPct": 94,
       "minOccupancyPct": 94,
-      "totalAvailable": 63,
-      "totalOccupied": 971,
+      "totalAvailable": 60,
+      "totalOccupied": 974,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -7073,8 +7067,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 170,
-      "totalOccupied": 864,
+      "totalAvailable": 169,
+      "totalOccupied": 865,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -7237,13 +7231,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "40-50%",
-    "availabilityEstimate": 43,
+    "availabilityEstimate": 44,
     "seatingAggregate": {
-      "avgOccupancyPct": 43,
-      "maxOccupancyPct": 43,
-      "minOccupancyPct": 43,
-      "totalAvailable": 586,
-      "totalOccupied": 448,
+      "avgOccupancyPct": 44,
+      "maxOccupancyPct": 44,
+      "minOccupancyPct": 44,
+      "totalAvailable": 584,
+      "totalOccupied": 450,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -7323,9 +7317,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 80,
-      "minOccupancyPct": 73,
-      "totalAvailable": 1046,
-      "totalOccupied": 3282,
+      "minOccupancyPct": 74,
+      "totalAvailable": 1043,
+      "totalOccupied": 3285,
       "performancesWithData": 4
     },
     "popularityScore": 59,
@@ -7482,8 +7476,8 @@
       "avgOccupancyPct": 70,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 70,
-      "totalAvailable": 308,
-      "totalOccupied": 726,
+      "totalAvailable": 306,
+      "totalOccupied": 728,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -7732,8 +7726,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 85,
-      "totalAvailable": 280,
-      "totalOccupied": 1788,
+      "totalAvailable": 275,
+      "totalOccupied": 1793,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7771,10 +7765,10 @@
     "availabilityEstimate": 92,
     "seatingAggregate": {
       "avgOccupancyPct": 92,
-      "maxOccupancyPct": 96,
+      "maxOccupancyPct": 97,
       "minOccupancyPct": 87,
-      "totalAvailable": 568,
-      "totalOccupied": 6092,
+      "totalAvailable": 564,
+      "totalOccupied": 6096,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -8048,13 +8042,13 @@
     "availabilityEstimate": 75,
     "seatingAggregate": {
       "avgOccupancyPct": 75,
-      "maxOccupancyPct": 80,
+      "maxOccupancyPct": 81,
       "minOccupancyPct": 69,
-      "totalAvailable": 1346,
-      "totalOccupied": 4064,
+      "totalAvailable": 1332,
+      "totalOccupied": 4078,
       "performancesWithData": 5
     },
-    "popularityScore": 62,
+    "popularityScore": 63,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Victoria Wood's dinnerladies at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "A brand-new stage adaptation starring Les Dennis as maintenance man Stan, Sue Cleaver as Jean, Karen Henthorn as Dolly, and introducing Amy Drake as Bren. More than 25 years after it first aired on BBC One, Victoria Wood’s much-loved sitcom dinnerladies is heading to the stage, in the first piece of Victoria’s work to be produced by her estate. Featuring a story inspired by the original TV series’, the show brings back all the characters audiences know and love from the Manchester canteen. Originally written by and starring Victoria Wood, dinnerladies became one of Britain’s most adored comedies thanks to its sharp humour, warmth and brilliantly observed characters. Now Stan, Bren, Tony, Dolly, Jean, Twinkle, Anita and the rest of the canteen crew are back for a fresh helping of laughs, chaos and classic Victoria Wood comedy. Whether you’re revisiting an old favourite or discovering it for the first time, dinnerladies serves up a hilarious night out packed with heart, nostalgia and plenty of surprises.",
@@ -8132,8 +8126,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 418,
-      "totalOccupied": 616,
+      "totalAvailable": 416,
+      "totalOccupied": 618,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -8209,8 +8203,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 86,
-      "totalOccupied": 948,
+      "totalAvailable": 84,
+      "totalOccupied": 950,
       "performancesWithData": 1
     },
     "popularityScore": 65,
@@ -8705,8 +8699,8 @@
       "avgOccupancyPct": 47,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 47,
-      "totalAvailable": 546,
-      "totalOccupied": 488,
+      "totalAvailable": 548,
+      "totalOccupied": 486,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -8872,8 +8866,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 432,
-      "totalOccupied": 602,
+      "totalAvailable": 436,
+      "totalOccupied": 598,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -9562,8 +9556,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 61,
-      "totalAvailable": 1105,
-      "totalOccupied": 2141,
+      "totalAvailable": 1104,
+      "totalOccupied": 2142,
       "performancesWithData": 3
     },
     "popularityScore": 57,
@@ -10619,13 +10613,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 72,
+    "availabilityEstimate": 73,
     "seatingAggregate": {
-      "avgOccupancyPct": 72,
-      "maxOccupancyPct": 72,
-      "minOccupancyPct": 72,
-      "totalAvailable": 286,
-      "totalOccupied": 748,
+      "avgOccupancyPct": 73,
+      "maxOccupancyPct": 73,
+      "minOccupancyPct": 73,
+      "totalAvailable": 284,
+      "totalOccupied": 750,
       "performancesWithData": 1
     },
     "popularityScore": 58,
@@ -11419,8 +11413,8 @@
       "avgOccupancyPct": 70,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 70,
-      "totalAvailable": 313,
-      "totalOccupied": 721,
+      "totalAvailable": 311,
+      "totalOccupied": 723,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -11460,8 +11454,8 @@
       "avgOccupancyPct": 56,
       "maxOccupancyPct": 56,
       "minOccupancyPct": 56,
-      "totalAvailable": 458,
-      "totalOccupied": 576,
+      "totalAvailable": 456,
+      "totalOccupied": 578,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11712,8 +11706,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 86,
       "minOccupancyPct": 60,
-      "totalAvailable": 1692,
-      "totalOccupied": 4800,
+      "totalAvailable": 1683,
+      "totalOccupied": 4809,
       "performancesWithData": 6
     },
     "popularityScore": 59,
@@ -11878,9 +11872,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 90,
-      "minOccupancyPct": 85,
-      "totalAvailable": 253,
-      "totalOccupied": 1815,
+      "minOccupancyPct": 86,
+      "totalAvailable": 249,
+      "totalOccupied": 1819,
       "performancesWithData": 2
     },
     "popularityScore": 86,
